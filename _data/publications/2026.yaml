@@ -1,0 +1,414 @@
+journals:
+  - authors: "Y. Matsushita, Y. Hosoda, R. Okada, J.-H. Lee"
+    title: "Development of Compact Autonomous Roadside Weeding Robot for Road Infrastructure Maintenance"
+    venue: "Journal of Robotics and Mechatronics, vol. 38, no. 4, pp. 984-997, 2026"
+    link: "https://www.fujipress.jp/jrm/rb/robot003800040984/"
+
+  - authors: "A. A. Farouq, Y. Hosoda, J.-H. Lee"
+    title: "A Transfer Learning Approach for Generalizing Reinforcement Learning in Autonomous Robot Navigation Using LiDAR: Cross-Platform Adaptation and Obstacle Avoidance"
+    venue: "IEEE Access, vol. 14, pp. 67170–67186, 2026"
+    link: "https://ieeexplore.ieee.org/abstract/document/11503244"
+
+  - authors: "T.T.N. Nguyen, Q.T. Dam, D.T. Tran, J.-H. Lee"
+    title: "A survey on generative nonverbal facial behavior for highly realistic embodied agents"
+    venue: "Intelligent Service Robotics, vol. 19, Article 27, 2026"
+    link: "https://link.springer.com/article/10.1007/s11370-025-00674-2"
+
+  - authors: "清水 郁博, 細田 侑也, 李 周浩"
+    title: "天井移動ロボットの移動機構制約を考慮したマルチエージェント経路計画アルゴリズム"
+    venue: "日本ロボット学会誌 (採択済み)"
+    link: "https://www.rsj.or.jp/pub/jrsj/advpub/260312-06.html"
+
+  - authors: "Y. Nishikori, Y. Hosoda, J.-H. Lee"
+    title: "R-Metaverse: Multimodal Social Cues for Real-World-Centered Telepresence–MR Collaboration with Telepresence Robots"
+    venue: "Advanced Robotics (to be published)"
+    link: "https://doi.org/10.1080/01691864.2026.2743361"
+
+  - authors: "細田 侑也, 荒木 颯吾, 李 周浩"
+    title: "発話意図と韻律情報に基づくロボットアームの共発話ジェスチャ生成"
+    venue: "計測自動制御学会論文集, 第63巻第1号, 2027年（採択済み）"
+    link: ""
+
+
+international_conferences:
+  - authors: "A. Al Farouq, Y. Hosoda, J.-H. Lee"
+    title: "Adversarial Geometric Traps: A DRL-Driven ROS 2 Framework for Robust Mapless Navigation in Dead-End Scenarios"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 431-436"
+    link: "https://ieeexplore.ieee.org/document/11626792"
+
+  - authors: "I. Kawahara, Y. Hosoda, J.-H. Lee"
+    title: "EdgeJamMa: Edge-Enhanced Joint Mamba for Feature Matching"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 677-682"
+    link: "https://ieeexplore.ieee.org/document/11626773"
+
+  - authors: "J. Park, Y. Hosoda, J.-H. Lee"
+    title: "Robotic Mosaic Art System Using Semantic Segmentation and Depth Information"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 528-533"
+    link: "https://ieeexplore.ieee.org/document/11626778"
+
+  - authors: "R. Okada, Y. Matsushita, Y. Hosoda, J.-H. Lee"
+    title: "Development of a Navigation Method for an Autonomous Weeding Robot"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 287-292"
+    link: "https://ieeexplore.ieee.org/document/11626711"
+
+  - authors: "K. Morita, Y. Hosoda, J.-H. Lee"
+    title: "Vision-Guided and Gesture-Based Multimodal Conversational Interaction for Intelligent Spaces"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026"
+    link: ""
+
+  - authors: "H. Chen, N. T. T. Nguyen, Y. Hosoda, J.-H. Lee"
+    title: "Pain Expression Generation with PainDiffusion: A Lightweight Study of Inference Hyperparameters and Subjective Naturalness"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 224-228 (Best Conference Paper)"
+    link: "https://ieeexplore.ieee.org/document/11626795"
+
+  - authors: "I. Ippitsu, Y. Hosoda, J.-H. Lee"
+    title: "Development of a Handheld Scanner and Semi-Automatic Primitive Fitting Using a Point-Cloud Map"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 689-694"
+    link: "https://ieeexplore.ieee.org/document/11626762"
+
+  - authors: "Y. Matsushita, Y. Suzuki, Y. Hosoda, J.-H. Lee"
+    title: "Development of a Delivery Robot with Switchable Locomotion Mechanisms for Traversal of Step-like Discontinuities"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 456-461"
+    link: "https://ieeexplore.ieee.org/document/11626802"
+
+  - authors: "N. T. T. Nguyen, Y. Hosoda, J.-H. Lee"
+    title: "Pose-Free Sparse View 4D Face Capture with 3D Gaussian Splatting"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026"
+    link: ""
+
+  - authors: "H. Tsuka, K. Minesaki, Y. Hosoda, J.-H. Lee"
+    title: "View-Aware Person Re-Identification for Improving Long-Term Identity Consistency in Multi-Object Tracking"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 522-527"
+    link: "https://ieeexplore.ieee.org/document/11626689"
+
+  - authors: "A. Rahagiyanto, Y. Hosoda, J.-H. Lee"
+    title: "Early Recognition and Temporal Stability in Three-Channel Low-Density EMG: Impact of Segmentation Strategies for Real-Time Myoelectric Interfaces"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 218-223"
+    link: "https://ieeexplore.ieee.org/document/11626741"
+
+  - authors: "D. B. Trong, Y. Hosoda, J.-H. Lee"
+    title: "TemporalACE: A Post-Processing Temporal Filter for Scene Coordinate Regression"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026"
+    link: ""
+
+  - authors: "A. Fumimoto, Y. Hosoda, J.-H. Lee"
+    title: "Estimating People's Positions Based on Pre-Constructed Indoor Maps and Collecting Log Data"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 683-688"
+    link: "https://ieeexplore.ieee.org/document/11626698"
+
+  - authors: "A. Mitsushima, N. T. T. Nguyen, Y. Hosoda, J.-H. Lee"
+    title: "Design and Evaluation of Gait Motions for Quadruped Robots to Evoke Different Age Impressions"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 610-615"
+    link: "https://ieeexplore.ieee.org/document/11626724"
+
+  - authors: "A. Fujii, F. Shimizu, Y. Hosoda, J.-H. Lee"
+    title: "Structural Redesign of a Ceiling-Climbing Robot for Faster and More Stable Locomotion"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 450-455"
+    link: "https://ieeexplore.ieee.org/document/11626661"
+
+  - authors: "H. Takai, Y. Hosoda, J.-H. Lee"
+    title: "A Singing Voice Evaluation System for A Cappella Performance"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 652-657"
+    link: "https://ieeexplore.ieee.org/document/11626797"
+
+  - authors: "K. Kawai, Y. Hosoda, J.-H. Lee"
+    title: "Movement Log Generation Using a Robotic Arm for Preventing Forgotten Objects"
+    venue: "Proceedings of the 23rd International Conference on Ubiquitous Robots (UR), Osaka, Japan, 2026, pp. 171-176"
+    link: "https://ieeexplore.ieee.org/document/11626662"
+
+  - authors: "Boheng Liu, Yuya Hosoda, Joo-Ho Lee"
+    title: "Next-Best-View Planning with Variable Camera Height and Pitch for Indoor 3D Reconstruction"
+    venue: "2027 IEEE/SICE International Symposium on System Integration (SII 2027), Kobe, Japan, Jan. 2027 （採択済み）"
+    link: ""
+
+  - authors: "Huiling Jin, Tri Tung Nguyen Nguyen, Yuya Hosoda, Joo-Ho Lee"
+    title: "A Comparative Study of Two Coaxial 3-RRS Spherical Parallel Manipulator Designs for Glenohumeral Joint Emulation"
+    venue: "2027 IEEE/SICE International Symposium on System Integration (SII 2027), Kobe, Japan, Jan. 2027 （採択済み）"
+    link: ""
+
+  - authors: "Angga Rahagiyanto, Yuya Hosoda, Joo-Ho Lee"
+    title: "A Cyber-Physical System for Camera-Free sEMG Gesture Control of a Simulated Robot Hand: Privileged-Information Distillation and Cross-Subject Evaluation"
+    venue: "2027 IEEE/SICE International Symposium on System Integration (SII 2027), Kobe, Japan, Jan. 2027 （採択済み）"
+    link: ""
+
+  - authors: "Fumihiro Shimizu, Yuya Hosoda, Joo-Ho Lee"
+    title: "Cooperative Control of Ceiling-Mobile PTZ Cameras to Improve Front and Back-View Coverage of Moving Humanoids"
+    venue: "2027 IEEE/SICE International Symposium on System Integration (SII 2027), Kobe, Japan, Jan. 2027 （採択済み）"
+    link: ""
+
+
+domestic_conferences:
+  - authors: "山本 柊太, 細田 侑也, 李 周浩"
+    title: "環境カメラによる先行検出を用いた配膳ロボットの人物回避"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3A1-22, 2026年12月10日"
+    link: ""
+
+  - authors: "陳 杭秀, NGUYEN Tri Tung Nguyen, 細田 侑也, 李 周浩"
+    title: "PainDiffusion における生成パラメータと 2 次元顔特徴点変位の関係分析"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3B2-01, 2026年12月10日"
+    link: ""
+
+  - authors: "Rahagiyanto Angga, 細田 侑也, 李 周浩"
+    title: "Camera-Free sEMG Gesture Control via Privileged Distillation and Cross-Subject Evaluation"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3D2-11, 2026年12月10日"
+    link: ""
+
+  - authors: "三﨑 祐里奈, 一筆 一留, 細田 侑也, 李 周浩"
+    title: "外部視点に基づく人型ロボットの人物追従制御システムの構築"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3E2-10, 2026年12月10日"
+    link: ""
+
+  - authors: "鍋田 夏輝, 細田 侑也, 李 周浩"
+    title: "IMU を用いたワンハンド・ダンベルカールにおけるフォームエラー検出"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3A3-19, 2026年12月10日"
+    link: ""
+
+  - authors: "出崎 将一朗, 松下 優希, 細田 侑也, 李 周浩"
+    title: "車輪・クローラ複合機構を用いた屋内配送ロボットの階段走行"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3C3-10, 2026年12月10日"
+    link: ""
+
+  - authors: "一筆 一留, 細田 侑也, 李 周浩"
+    title: "複数時刻の平面対応付けを用いたオフライン 3 次元地図最適化"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3D3-21, 2026年12月10日"
+    link: ""
+
+  - authors: "JIN HUILING, NGUYEN Tri Tung Nguyen, 細田 侑也, 李 周浩"
+    title: "肩甲上腕関節の運動再現を目的とした 2 種類の同軸 3-RRS 球面パラレルマニピュレータの比較研究"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3E3-06, 2026年12月10日"
+    link: ""
+
+  - authors: "河原 壱樹, 細田 侑也, 李 周浩"
+    title: "熱赤外線 SLAM における不確かさを考慮した双方向相対姿勢推定手法の提案"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3A4-02, 2026年12月10日"
+    link: ""
+
+  - authors: "LUO JIE, 細田 侑也, 李 周浩"
+    title: "スライドレールとギア機構を用いた生活支援ロボットハンドの開発"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3B4-05, 2026年12月10日"
+    link: ""
+
+  - authors: "Duong Binh Trong, Hosoda Yuya, Lee Joo-Ho"
+    title: "Adaptive Temporal Filtering for Scene Coordinate Regression Based on Pose-Solver Reliability"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3D4-14, 2026年12月10日"
+    link: ""
+
+  - authors: "NGUYEN Tri Tung Nguyen, 細田 侑也, 李 周浩"
+    title: "Distilled Behavior Tree-Based Modeling For Generative Crowd Behavior in Simulation Environment."
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3E4-01, 2026年12月10日"
+    link: ""
+
+  - authors: "文元 朝陽, 田中 大雅, 細田 侑也, 李 周浩"
+    title: "視覚情報を用いた模倣学習による非把持押し操作におけるグリッパ開度のタスク依存性評価"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 3C5-12, 2026年12月10日"
+    link: ""
+
+  - authors: "善入 晃平, 細田 侑也, 李 周浩"
+    title: "弱握力者のための外骨格型把持補助デバイスの機構設計と保持性能評価"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 2E1-04, 2026年12月9日"
+    link: ""
+
+  - authors: "岡田 隆志, 藤井 愛奈, 細田 侑也, 李 周浩"
+    title: "補助装具を用いたロボットアームによるケーブルへのゴム製リング挿入手法の提案"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 2B2-01, 2026年12月9日"
+    link: ""
+
+  - authors: "中井 伽音, 河原 壱樹, 細田 侑也, 李 周浩"
+    title: "知能化空間における個人識別を統合したマルチカメラ人物追跡システムの構築"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 2A3-01, 2026年12月9日"
+    link: ""
+
+  - authors: "吉田 集, 河原 壱樹, 細田 侑也, 李 周浩"
+    title: "移動ロボットの自律探索に基づく環境カメラの自動外部キャリブレーション手法の提案"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 2A3-02, 2026年12月9日"
+    link: ""
+
+  - authors: "河合 海翔, 細田 侑也, 李 周浩"
+    title: "知能化空間における移動ロボットを用いた詳細な行動ログ取得"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 2A3-10, 2026年12月9日"
+    link: ""
+
+  - authors: "河原 壱樹, 細田 侑也, 李 周浩"
+    title: "知能化空間における動的な情報取得のための情報指向 API アーキテクチャの提案"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 2A3-11, 2026年12月9日"
+    link: ""
+
+  - authors: "松下 優希, 細田 侑也, 李 周浩"
+    title: "除草ロボット群の局所負荷に応じた工程間時間差制御"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 2C3-13, 2026年12月9日"
+    link: ""
+
+  - authors: "吉田 集, 細田 侑也, 李 周浩"
+    title: "実画像と環境センサ情報から生成したシーングラフに基づくユーザのニーズ推定"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 2D3-15, 2026年12月9日"
+    link: ""
+
+  - authors: "花井 健人, 細田 侑也, 李 周浩"
+    title: "大規模言語モデルと RAG による日常的メンタルヘルス支援システムの構築"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 2B4-03, 2026年12月9日"
+    link: ""
+
+  - authors: "日隈 滉太, 松下 優希, 細田 侑也, 李 周浩"
+    title: "路肩用除草ロボットのマルチエージェント化のための小型草刈りロボットの開発"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 2C4-08, 2026年12月9日"
+    link: ""
+
+  - authors: "塚 春輝, 細田 侑也, 李 周浩"
+    title: "知能化空間における人物行動認識に基づく移動サービスロボット制御"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1E1-08, 2026年12月8日"
+    link: ""
+
+  - authors: "藤井 愛奈, 清水 郁博, 細田 侑也, 李 周浩"
+    title: "天井面移動ロボット Mobile Module の実天井面における走行性能評価"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1E2-08, 2026年12月8日"
+    link: ""
+
+  - authors: "髙井 日美暉, 細田 侑也, 李 周浩"
+    title: "揚げ物調理における音響特徴と温度変化の対応関係の解析"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1A3-16, 2026年12月8日"
+    link: ""
+
+  - authors: "岡田 隆志, 松下 優希, 細田 侑也, 李 周浩"
+    title: "屋外移動ロボットにおけるリアルタイムセマンティックマップ構築と性能評価"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1B3-13, 2026年12月8日"
+    link: ""
+
+  - authors: "Sui Qifeng, 細田 侑也, 李 周浩"
+    title: "Boundary-Enhanced Lightweight Detection Transformer for Small Object Detection in UAV Aerial Imagery"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1D3-05, 2026年12月8日"
+    link: ""
+
+  - authors: "Liu Boheng, Hosoda Yuya, Lee Joo-Ho"
+    title: "Discrepancy-Guided Viewpoint Planning for Indoor Re-observation with a Mobile Robot"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1F3-09, 2026年12月8日"
+    link: ""
+
+  - authors: "光島 愛, NGUYEN Tri Tung Nguyen, Ardiansyah Al Farouq, 細田 侑也, 李 周浩"
+    title: "四足歩行ロボットによる人誘導・追従を動的に切り替えるシステムの構築"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1A5-03, 2026年12月8日"
+    link: ""
+
+  - authors: "陳 家帥, 細田 侑也, 李 周浩"
+    title: "生体・環境情報に基づく知能化空間における生活支援システムの構築"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1F5-11, 2026年12月8日"
+    link: ""
+
+  - authors: "森田 勝之, 河原 壱樹, 細田 侑也, 李 周浩"
+    title: "人物ノードを基準とした複数視点シーングラフの統合と評価"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1B6-11, 2026年12月8日"
+    link: ""
+
+  - authors: "田中 大雅, 文元 朝陽, 細田 侑也, 李 周浩"
+    title: "視覚プロンプトを用いた模倣学習による複数の押し動作の獲得"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1E7-02, 2026年12月8日"
+    link: ""
+
+  - authors: "TRAN HAIDUONG, 細田 侑也, 李 周浩"
+    title: "Failure-Aware HIL-SERL with Privileged Contact Signals"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1E7-03, 2026年12月8日"
+    link: ""
+
+  - authors: "茂 陸人, 細田 侑也, 李 周浩"
+    title: "天井移動ロボットの協調経路計画における狭路対称性推論の拡張"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1A8-07, 2026年12月8日"
+    link: ""
+
+  - authors: "Al Farouq Ardiansyah, 細田 侑也, 李 周浩"
+    title: "A Study on LiDAR Sector Resolution for DRL-Based Mapless Navigation in Geometric Trap Environments"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1B8-15, 2026年12月8日"
+    link: ""
+
+  - authors: "清水 郁博, 細田 侑也, 李 周浩"
+    title: "作業用ヒューマノイドの死角補完を目的とした天井移動型 PTZ カメラの再配置"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1B8-18, 2026年12月8日"
+    link: ""
+
+  - authors: "朴 峻佑, 細田 侑也, 李 周浩"
+    title: "ロボティクスモザイクアートシステムを用いた立体作品の生成"
+    venue: "第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026), 1B8-21, 2026年12月8日"
+    link: ""
+
+  - authors: "細田 侑也, 廣澤 考治, 李 周浩"
+    title: "天井面移動ロボットにおける充電制約付きマルチエージェント経路計画"
+    venue: "電子情報通信学会ソサイエティ大会, 2026年9月"
+    link: ""
+
+  - authors: "劉 博恒, 細田 侑也, 李 周浩"
+    title: "Indoor 3D Reconstruction Based on Autonomous Exploration and Viewpoint Planning with a Mobile Robot"
+    venue: "第44回日本ロボット学会学術講演会, 2026年9月"
+    link: ""
+
+  - authors: "岡田 隆志, 松下 優希, 細田 侑也, 李 周浩"
+    title: "道路形状に基づく自律除草ロボットのナビゲーション手法の開発"
+    venue: "第44回日本ロボット学会学術講演会, 2026年9月"
+    link: ""
+
+  - authors: "清水 郁博, 細田 侑也, 李 周浩"
+    title: "天井移動ロボットによる動的環境センシングのための観測配置制御"
+    venue: "第44回日本ロボット学会学術講演会, 2026年9月"
+    link: ""
+
+  - authors: "松下 優希, 鈴木 優介, 細田 侑也, 李 周浩"
+    title: "切り替え可能な移動機構を備えた配送ロボットの段差検出手法の提案"
+    venue: "第44回日本ロボット学会学術講演会, 2026年9月"
+    link: ""
+
+  - authors: "森田 勝之, 細田 侑也, 李 周浩"
+    title: "視覚情報とジェスチャに基づく知能化空間のためのマルチモーダル対話型インタラクション"
+    venue: "画像の認識・理解シンポジウム2026 (MIRU 2026), 2026年8月"
+    link: ""
+
+  - authors: "一筆 一留, 細田 侑也, 李 周浩"
+    title: "点群地図を用いたハンドヘルドスキャナと半自動プリミティブフィッティングの開発"
+    venue: "画像の認識・理解シンポジウム2026 (MIRU 2026), 2026年8月"
+    link: ""
+
+  - authors: "吉田 集, 細田 侑也, 李 周浩"
+    title: "自動化ルール設計のためのシーングラフを用いたユーザのニーズ推定"
+    venue: "画像の認識・理解シンポジウム2026 (MIRU 2026), 2026年8月"
+    link: ""
+
+  - authors: "塚 春輝, 峯崎 翔琉, 細田 侑也, 李 周浩"
+    title: "知能化空間における人物の正面画像に限定したReID手法"
+    venue: "画像の認識・理解シンポジウム2026 (MIRU 2026), 2026年8月"
+    link: ""
+
+  - authors: "文元 朝陽, 細田 侑也, 李 周浩"
+    title: "事前構築三次元地図を用いた屋内ドローン監視におけるWhere-Who-What統合推定"
+    venue: "画像の認識・理解シンポジウム2026 (MIRU 2026), 2026年8月"
+    link: ""
+
+  - authors: "河原 壱樹, 細田 侑也, 李 周浩"
+    title: "単眼熱赤外線カメラを用いた深度情報に基づくVisual Odometryの構築と評価"
+    venue: "画像の認識・理解シンポジウム2026 (MIRU 2026), 2026年8月"
+    link: ""
+
+  - authors: "Hangxiu CHEN, NGUYEN Tri Tung Nguyen, 細田 侑也, 李 周浩"
+    title: "Pain Expression Generation with PainDiffusion: A Lightweight Study of Inference Hyperparameters and Subjective Naturalness"
+    venue: "画像の認識・理解シンポジウム2026 (MIRU 2026), 2026年8月"
+    link: ""
+
+  - authors: "朴 峻佑, 細田 侑也, 李 周浩"
+    title: "絵画の意味的領域と深度値に基づくロボティクスモザイクアートシステムの開発"
+    venue: "ロボティクス・メカトロニクス講演会2026, 2026年6月"
+    link: ""
+
+  - authors: "河原 壱樹, 細田 侑也, 李 周浩"
+    title: "EdgeJamMa: エッジ特徴を用いたJoint Mambaによる特徴マッチング"
+    venue: "ロボティクス・メカトロニクス講演会2026, 2026年6月"
+    link: ""
+
+  - authors: "光島 愛, NGUYEN Tri Tung Nguyen, 細田 侑也, 李 周浩"
+    title: "四足歩行ロボットにおける異なる年齢印象を持たせる歩行動作の設計と評価"
+    venue: "ロボティクス・メカトロニクス講演会2026, 2026年6月"
+    link: ""
+
+  - authors: "藤井 愛奈, 清水 郁博, 細田 侑也, 李 周浩"
+    title: "天井面移動ロボットMobile Moduleの高速・安定移動に向けた構造改善と評価"
+    venue: "ロボティクス・メカトロニクス講演会2026, 2026年6月"
+    link: ""
+
+  - authors: "河合 海翔, 細田 侑也, 李 周浩"
+    title: "忘れ物防止のためのロボットアームを用いた移動ログ生成"
+    venue: "ロボティクス・メカトロニクス講演会2026, 2026年6月"
+    link: ""

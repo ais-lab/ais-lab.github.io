@@ -19,17 +19,6 @@ journals:
     venue: "IEEE Sensors Journal, vol. 26, no. 3, pp. 4212-4224, 2026"
     link: "https://ieeexplore.ieee.org/document/11235500"
 
-  - authors: "T. T. Nguyen Nguyen, Q. T. Dam, D. T. Tran and J. -H. Lee"
-    title: "A Survey on Generative Non-verbal Facial Behavior for Highly Realistic Embodied Agents"
-    venue: "Intelligent Service Robotics Journal, (to be accepted)"
-    link: ""
-
-  - authors: "清水郁博, 細田侑也, 李周浩"
-    title: "天井移動ロボットの移動機構制約を考慮したマルチエージェント経路計画アルゴリズム"
-    venue: "日本ロボット学会誌, (採択済み)"
-    link: ""
-
-
 international_conferences:
   - authors: "A. Al Farouq, D. T. Tran and J. -H. Lee"
     title: "SafePCA: Enhancing Autonomous Robot Navigation in Dynamic Crowds Using Proximal Policy Optimization and Cellular Automata"
